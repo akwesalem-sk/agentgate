@@ -1,0 +1,4 @@
+Copy everything in this folder into your inner "agentgate" project folder
+(the one that has package.json, .env, contracts, frontend) and choose
+"Replace the files in the destination" when Windows asks.
+Your .env and frontend\.env.local files are NOT in this update, so they stay as they are.
